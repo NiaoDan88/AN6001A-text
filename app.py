@@ -8,3 +8,4 @@ def predict(headline):
 
 iface = gr.Interface(fn=predict, inputs='text',outputs='text')
 iface.launch(server_name='0.0.0.0')
+#test
